@@ -1,11 +1,6 @@
 import React from 'react';
 
-export default function BalanceSummary() {
-    // Hardcoded for week 1
-    const income = 5200.00;
-    const expense = 1850.50;
-    const balance = income - expense;
-
+export default function BalanceSummary({ income, expense, balance }) {
     const formatMoney = (val) => '$' + parseFloat(val).toFixed(2);
 
     return (
