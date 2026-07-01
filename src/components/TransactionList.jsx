@@ -12,11 +12,11 @@ export default function TransactionList() {
     ];
 
     return (
-        <div className="flex flex-col h-full">
-            <h2 className="text-xl font-semibold mb-4 border-b border-white border-opacity-20 pb-2 text-gray-200">
+        <div className="flex flex-col h-full p-6">
+            <h2 className="text-lg font-medium text-gray-900 mb-4 border-b border-gray-200 pb-3">
                 Recent Transactions
             </h2>
-            <div className="flex-1 overflow-y-auto pr-2">
+            <div className="flex-1 overflow-y-auto">
                 {sampleTransactions.map(tx => (
                     <TransactionItem key={tx.id} transaction={tx} />
                 ))}
